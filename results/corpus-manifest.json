@@ -1,0 +1,135 @@
+[
+  {
+    "gutenberg_id": 244,
+    "title": "A Study in Scarlet",
+    "author": "Arthur Conan Doyle",
+    "file": "a-study-in-scarlet.txt",
+    "chars": 239427
+  },
+  {
+    "gutenberg_id": 2097,
+    "title": "The Sign of the Four",
+    "author": "Arthur Conan Doyle",
+    "file": "the-sign-of-the-four.txt",
+    "chars": 232122
+  },
+  {
+    "gutenberg_id": 1661,
+    "title": "The Adventures of Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "file": "the-adventures-of-sherlock-holmes.txt",
+    "chars": 562203
+  },
+  {
+    "gutenberg_id": 834,
+    "title": "The Memoirs of Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "file": "the-memoirs-of-sherlock-holmes.txt",
+    "chars": 569554
+  },
+  {
+    "gutenberg_id": 2852,
+    "title": "The Hound of the Baskervilles",
+    "author": "Arthur Conan Doyle",
+    "file": "the-hound-of-the-baskervilles.txt",
+    "chars": 354132
+  },
+  {
+    "gutenberg_id": 108,
+    "title": "The Return of Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "file": "the-return-of-sherlock-holmes.txt",
+    "chars": 673678
+  },
+  {
+    "gutenberg_id": 3289,
+    "title": "The Valley of Fear",
+    "author": "Arthur Conan Doyle",
+    "file": "the-valley-of-fear.txt",
+    "chars": 313580
+  },
+  {
+    "gutenberg_id": 2350,
+    "title": "His Last Bow",
+    "author": "Arthur Conan Doyle",
+    "file": "his-last-bow.txt",
+    "chars": 323847
+  },
+  {
+    "gutenberg_id": 69700,
+    "title": "The Case-Book of Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "file": "the-case-book-of-sherlock-holmes.txt",
+    "chars": 453756
+  },
+  {
+    "gutenberg_id": 98,
+    "title": "A Tale of Two Cities",
+    "author": "Charles Dickens",
+    "file": "a-tale-of-two-cities.txt",
+    "chars": 757605
+  },
+  {
+    "gutenberg_id": 1400,
+    "title": "Great Expectations",
+    "author": "Charles Dickens",
+    "file": "great-expectations.txt",
+    "chars": 994617
+  },
+  {
+    "gutenberg_id": 730,
+    "title": "Oliver Twist",
+    "author": "Charles Dickens",
+    "file": "oliver-twist.txt",
+    "chars": 893161
+  },
+  {
+    "gutenberg_id": 766,
+    "title": "David Copperfield",
+    "author": "Charles Dickens",
+    "file": "david-copperfield.txt",
+    "chars": 1934727
+  },
+  {
+    "gutenberg_id": 1342,
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "file": "pride-and-prejudice.txt",
+    "chars": 728714
+  },
+  {
+    "gutenberg_id": 161,
+    "title": "Sense and Sensibility",
+    "author": "Jane Austen",
+    "file": "sense-and-sensibility.txt",
+    "chars": 670673
+  },
+  {
+    "gutenberg_id": 158,
+    "title": "Emma",
+    "author": "Jane Austen",
+    "file": "emma.txt",
+    "chars": 880425
+  },
+  {
+    "gutenberg_id": 141,
+    "title": "Mansfield Park",
+    "author": "Jane Austen",
+    "file": "mansfield-park.txt",
+    "chars": 883971
+  },
+  {
+    "gutenberg_id": 105,
+    "title": "Persuasion",
+    "author": "Jane Austen",
+    "file": "persuasion.txt",
+    "chars": 464828
+  },
+  {
+    "gutenberg_id": 121,
+    "title": "Northanger Abbey",
+    "author": "Jane Austen",
+    "file": "northanger-abbey.txt",
+    "chars": 434001
+  }
+]

@@ -1,0 +1,87 @@
+{
+  "model": "subq-savant-1.4",
+  "usage": {
+    "prompt_tokens": 3040068,
+    "completion_tokens": 3635,
+    "total_tokens": 3043703,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 3213
+    }
+  },
+  "latency_s": 102.7,
+  "answers": [
+    {
+      "question": "1. In The Man with the Twisted Lip, Watson's wife refers to her husband by a first name that is not John. What exactly does she say, word for word?",
+      "answer": "She calls him “James”: “Or should you rather that I sent James off to bed?”",
+      "citations": [
+        {
+          "book": "The Adventures of Sherlock Holmes",
+          "text": "“Or should you rather that I sent James off to bed?”",
+          "verification": "exact"
+        }
+      ]
+    },
+    {
+      "question": "2. What name does Betsey Trotwood insist on calling David Copperfield?",
+      "answer": "Trotwood (later shortened to Trot).",
+      "citations": [
+        {
+          "book": "David Copperfield",
+          "text": "“Trotwood Copperfield, you mean,” returned my aunt.",
+          "verification": "exact"
+        }
+      ]
+    },
+    {
+      "question": "3. In Pride and Prejudice, what is Mr Darcy's first name, and what is his estate called?",
+      "answer": "His first name is Fitzwilliam, and his estate is Pemberley.",
+      "citations": [
+        {
+          "book": "Pride and Prejudice",
+          "text": "“FITZWILLIAM DARCY.”",
+          "verification": "exact"
+        },
+        {
+          "book": "Pride and Prejudice",
+          "text": "the eye was instantly caught by Pemberley House",
+          "verification": "exact"
+        }
+      ]
+    },
+    {
+      "question": "4. Which novel in the corpus opens with 'It was the best of times', and in which city does Madame Defarge knit?",
+      "answer": "A Tale of Two Cities; Madame Defarge knits in Paris, in the Saint Antoine quarter.",
+      "citations": [
+        {
+          "book": "A Tale of Two Cities",
+          "text": "It was the best of times, it was the worst of times",
+          "verification": "exact"
+        },
+        {
+          "book": "A Tale of Two Cities",
+          "text": "in the suburb of Saint Antoine, in Paris, where it was spilled",
+          "verification": "exact"
+        },
+        {
+          "book": "A Tale of Two Cities",
+          "text": "Her knitting was before her",
+          "verification": "exact"
+        }
+      ]
+    },
+    {
+      "question": "5. In Emma, who is secretly engaged to Jane Fairfax?",
+      "answer": "Frank Churchill.",
+      "citations": [
+        {
+          "book": "Emma",
+          "text": "Frank Churchill and Miss Fairfax are engaged",
+          "verification": "exact"
+        }
+      ]
+    }
+  ]
+}
